@@ -1,2 +1,2 @@
-# Vishranthi-Vridha-Ashram
-Vishranthi Vridha Ashram
+# Vishranthi-Vrudh-Ashram
+Vishranthi Vrudh Ashram
